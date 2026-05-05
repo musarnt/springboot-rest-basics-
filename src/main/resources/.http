@@ -1,0 +1,27 @@
+### Crear coder
+POST http://localhost:8080/api/coders
+Content-Type: application/json
+
+{
+  "id": "2",
+  "name": "Juanes",
+  "clan": "JS"
+}
+
+### Obtener todos
+GET http://localhost:8080/api/coders
+
+### Obtener por ID
+GET http://localhost:8080/api/coders/1
+
+### Actualizar
+PUT http://localhost:8080/api/coders/1
+Content-Type: application/json
+
+{
+  "name": "Juan Actualizado",
+  "clan": "Python"
+}
+
+### Eliminar
+DELETE http://localhost:8080/api/coders/1

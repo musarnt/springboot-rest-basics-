@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Coders</title>
+</head>
+<body>
+<h1>Lista de Coders</h1>
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Clan</th>
+    </tr>
+    <tr th:each="coder : ${coders}">
+        <td th:text="${coder.id}"></td>
+        <td th:text="${coder.name}"></td>
+        <td th:text="${coder.clan}"></td>
+    </tr>
+</table>
+</body>
+</html>
