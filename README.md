@@ -65,7 +65,7 @@ Content-Type: application/json
 }
 ```
 
-## TODO
+## TO-DO
 
 - [ ] Conectar base de datos real (PostgreSQL)
 - [ ] Mejorar vistas con CSS / Bootstrap
